@@ -16,7 +16,11 @@ const icon=(name)=>({
 }[name]);
 const social=document.createElement('div');
 social.className='social';
-social.innerHTML=`<a href="${socialLinks.instagram}" target="_blank" rel="noopener" aria-label="Instagram">${icon('instagram')}</a><a href="${socialLinks.youtube}" target="_blank" rel="noopener" aria-label="YouTube">${icon('youtube')}</a><a href="${socialLinks.tiktok}" target="_blank" rel="noopener" aria-label="TikTok">${icon('tiktok')}</a>`;
+social.innerHTML=`
+<a href="${socialLinks.instagram}" target="_blank" rel="noopener" aria-label="Instagram">${icon('instagram')}</a>
+<a href="${socialLinks.facebook}" target="_blank" rel="noopener" aria-label="Facebook">${icon('facebook')}</a>
+<a href="${socialLinks.youtube}" target="_blank" rel="noopener" aria-label="YouTube">${icon('youtube')}</a>
+<a href="${socialLinks.tiktok}" target="_blank" rel="noopener" aria-label="TikTok">${icon('tiktok')}</a>`;
 document.body.append(social);
 document.querySelectorAll('.year').forEach(el=>el.textContent=new Date().getFullYear());
 
