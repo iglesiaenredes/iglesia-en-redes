@@ -2,9 +2,11 @@ const phone='529161417703';
 const wa=m=>`https://wa.me/${phone}?text=${encodeURIComponent(m)}`;
 document.querySelectorAll('[data-wa]').forEach(a=>{a.href=wa(a.dataset.wa);a.target='_blank';a.rel='noopener'});
 const socialLinks={
+  facebook: 'https://www.facebook.com/Iglesiaenredes',
   instagram:'https://www.instagram.com/iglesiaenredes/',
-  youtube:'https://www.youtube.com/@Iglesiaenredes',
-  tiktok:'https://www.tiktok.com/@iglesiaenredes'
+  tiktok:'https://www.tiktok.com/@iglesiaenredes',
+  youtube:'https://www.youtube.com/@Iglesiaenredes'
+  
 };
 const icon=(name)=>({
   instagram:'<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg>',
