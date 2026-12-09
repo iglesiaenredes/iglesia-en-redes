@@ -44,7 +44,6 @@
       <div class="portrait-card">
         <div class="portrait">
           <img src="assets/retrato-recorte.png" alt="Retrato del creador">
-          
         </div>
       </div>
       <div class="copy">
@@ -65,7 +64,10 @@
         <button class="arrow prev" aria-label="Anterior">‹</button>
         <button class="arrow next" aria-label="Siguiente">›</button>
       </div>
-      <div class="resource-controls"><div id="dots" class="dots"></div><button type="button" id="resource-autoplay" class="autoplay-toggle" aria-label="Pausar carrusel">Ⅱ Pausar</button></div>
+      <div class="resource-controls">
+        <div id="dots" class="dots"></div>
+        <button type="button" id="resource-autoplay" class="autoplay-toggle" aria-label="Pausar carrusel">Ⅱ Pausar</button>
+      </div>
       <p class="hint">Desliza o utiliza las flechas para explorar</p>
       <div class="free-more"><a class="pill free-more-link" href="recursos.html">Ver más contenido ↗</a></div>
     </section>
@@ -92,48 +94,86 @@
       <div class="premium-body">
         <div class="premium-label">Selección reciente</div>
         <div class="premium-track" id="premium-list"></div>
-        
       </div>
     </section>
 
     <section id="comentarios" class="surface alt-surface comments-section" aria-labelledby="comments-title">
-      <div class="section-heading"><span class="eyebrow">NUESTRA COMUNIDAD</span><h2 id="comments-title">Sus voces nos <em>inspiran.</em></h2><p>Comentarios y experiencias de quienes crean para sus iglesias.</p></div>
+      <div class="section-heading">
+        <span class="eyebrow">NUESTRA COMUNIDAD</span>
+        <h2 id="comments-title">Sus voces nos <em>inspiran.</em></h2>
+        <p>Comentarios y experiencias de quienes crean para sus iglesias.</p>
+      </div>
       <div class="comments-reel" aria-label="Galería de comentarios" aria-roledescription="carrusel">
-        <div class="comment-window" tabindex="0" aria-label="Comentarios: usa las flechas para navegar"><div class="comment-track" id="comment-track"></div></div>
-        <div class="comments-controls"><button id="comment-prev" type="button" aria-label="Anterior">‹</button><span id="comment-position"></span><button id="comment-next" type="button" aria-label="Siguiente">›</button><button id="comment-pause" type="button" aria-label="Pausar comentarios">Ⅱ</button></div>
+        <div class="comment-window" tabindex="0" aria-label="Comentarios: usa las flechas para navegar">
+          <div class="comment-track" id="comment-track"></div>
+        </div>
+        <div class="comments-controls">
+          <button id="comment-prev" type="button" aria-label="Anterior">‹</button>
+          <span id="comment-position"></span>
+          <button id="comment-next" type="button" aria-label="Siguiente">›</button>
+          <button id="comment-pause" type="button" aria-label="Pausar comentarios">Ⅱ</button>
+        </div>
         <p class="comment-hint">Selecciona un comentario para verlo completo.</p>
         <a class="pill" data-wa="Hola, quiero compartir mi experiencia con Iglesia en Redes.">Dejar un comentario ↗</a>
       </div>
     </section>
 
     <section id="contacto" class="contact surface deep-surface contact-projects">
-      <div class="contact-layout"><div class="contact-copy">
-      <span class="eyebrow">CONTÁCTAME</span>
-      <h2>Creemos algo juntos.</h2>
-      <p>¿Tienes dudas sobre los recursos o te interesa alguno en particular? Escríbeme por WhatsApp.</p>
-      <a class="pill coral" data-wa="¡Hola! Me gustaría desarrollar un proyecto con ustedes. ¿Podemos platicar?">Contáctame por WhatsApp ↗</a>
-    </div>
+      <div class="contact-layout">
+        <div class="contact-copy">
+          <span class="eyebrow">CONTÁCTAME</span>
+          <h2>Creemos algo juntos.</h2>
+          <p>¿Tienes dudas sobre los recursos o te interesa alguno en particular? Escríbeme por WhatsApp.</p>
+          <a class="pill coral" data-wa="¡Hola! Me gustaría desarrollar un proyecto con ustedes. ¿Podemos platicar?">Contáctame por WhatsApp ↗</a>
+        </div>
         <div class="projects-card" aria-label="Carrusel de proyectos realizados" aria-roledescription="carrusel">
-          <div class="projects-heading"><h3>Proyectos realizados</h3><span class="projects-count" aria-live="polite">01 / 04</span></div>
+          <div class="projects-heading">
+            <h3>Proyectos realizados</h3>
+            <span class="projects-count" aria-live="polite">01 / 04</span>
+          </div>
           <div class="projects-stage" tabindex="0" aria-label="Usa las flechas para explorar los proyectos">
             <button class="project-image" type="button" aria-label="Ampliar imagen del proyecto"><img src="assets/proyecto-2.webp" alt="Diseño de playeras"></button>
             <button class="project-arrow project-prev" type="button" aria-label="Proyecto anterior">‹</button>
             <button class="project-arrow project-next" type="button" aria-label="Proyecto siguiente">›</button>
           </div>
-          <div class="projects-meta"><div><small>AMISTADES · CAMPAMENTO CONVICCIÓN</small><h4 class="project-title" aria-live="polite">Diseño de playeras</h4></div><div class="project-dots" aria-label="Seleccionar imagen"></div></div>
+          <div class="projects-meta">
+            <div>
+              <small>AMISTADES · CAMPAMENTO CONVICCIÓN</small>
+              <h4 class="project-title" aria-live="polite">Diseño de playeras</h4>
+            </div>
+            <div class="project-dots" aria-label="Seleccionar imagen"></div>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer"><div class="footer-grid"><div class="footer-brand"><img src="assets/logo.png" alt="Iglesia en Redes"><h2>Iglesia en Redes</h2><p>Ideas, creatividad y mucho por crear.</p></div><div><h3>Explora</h3><a href="index.html#proyecto">Sobre el proyecto</a><a href="recursos.html">Recursos gratis</a><a href="index.html#aprende">Aprende a editar</a><a href="premium.html">Recursos premium</a></div><div><h3>Conectemos</h3>
-    <a href="https://www.instagram.com/iglesiaenredes/" target="_blank" rel="noopener">Instagram</a>
-    <a href="https://www.tiktok.com/@iglesiaenredes" target="_blank" rel="noopener">TikTok</a>
-    <a href="https://www.youtube.com/@Iglesiaenredes" target="_blank" rel="noopener">YouTube</a>
-    <a href="https://www.facebook.com/Iglesiaenredes" target="_blank" rel="noopener">Facebook</a>
-    <a data-wa="Hola, me gustaría recibir información sobre Iglesia en Redes.">WhatsApp ↗</a></div></div><div class="footer-bottom"><span>© <span class="year">2026</span> Iglesia en Redes</span><span>Creado por
-    <a href="https://www.facebook.com/colochocreativomx/" target="_blank" rel="noopener noreferrer"> <strong>ColochoCreativo</strong></a>
-    </span>
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Iglesia en Redes">
+        <h2>Iglesia en Redes</h2>
+        <p>Ideas, creatividad y mucho por crear.</p>
+      </div>
+      <div>
+        <h3>Explora</h3>
+        <a href="index.html#proyecto">Sobre el proyecto</a>
+        <a href="recursos.html">Recursos gratis</a>
+        <a href="index.html#aprende">Aprende a editar</a>
+        <a href="premium.html">Recursos premium</a>
+      </div>
+      <div>
+        <h3>Conectemos</h3>
+        <a href="https://www.instagram.com/iglesiaenredes/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/@iglesiaenredes" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://www.youtube.com/@Iglesiaenredes" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.facebook.com/Iglesiaenredes" target="_blank" rel="noopener">Facebook</a>
+        <a data-wa="Hola, me gustaría recibir información sobre Iglesia en Redes.">WhatsApp ↗</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span class="year">2026</span> Iglesia en Redes</span>
+      <span>Creado por <a href="https://www.facebook.com/colochocreativomx/" target="_blank" rel="noopener noreferrer"> <strong>ColochoCreativo</strong></a></span>
     </div>
   </footer>
 
