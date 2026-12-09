@@ -1,10 +1,43 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Descargar recurso | Iglesia en Redes</title><link rel="stylesheet" href="style.css"></head><body class="download-page"><main class="download-status surface"><img src="assets/logo.png" alt="Iglesia en Redes" width="76"><h1 id="download-title">Descargar recurso</h1><p id="download-message">El enlace de descarga estará disponible próximamente.</p><a class="pill" href="recursos.html">Explorar recursos gratuitos</a></main>
-<!-- CONFIGURACIÓN: sustituye cada href="#" por el enlace HTTPS real de descarga. No cambies los id. -->
-<div hidden id="download-links">
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Descargar recurso | Iglesia en Redes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="download-page">
+  <main class="download-status surface">
+    <img src="assets/logo.png" alt="Iglesia en Redes" width="76">
+    <h1 id="download-title">Descargar recurso</h1>
+    <p id="download-message">El enlace de descarga estará disponible próximamente.</p>
+    <a class="pill" href="recursos.html">Explorar recursos gratuitos</a>
+  </main>
+
+  <!-- CONFIGURACIÓN: sustituye cada href="#" por el enlace HTTPS real de descarga. No cambies los id. -->
+  <div hidden id="download-links">
     <a id="navidad-de-plata" href="https://www.mediafire.com/file/h9p5zilpwx1hpue/VISUALES_NAVIDAD_PLATA.zip/file">Visuales Navidad de Plata</a>
     <a id="navidad-alegre" href="https://www.mediafire.com/file/gfe2m6ino64y8td/NAVIDAD_ALEGRE.zip/file">Navidad Alegre</a>
     <a id="celebremos-juntos" href="https://www.mediafire.com/file/o4ty3fijcue6uza/CELEBREMOS_JUNTOS.zip/file">Celebremos Juntos</a>
     <a id="santa-cena" href="https://www.mediafire.com/file/o3zn6vac25npp7w/SANTA_CENA.zip/file">Santa Cena</a>
-</div><script>
-const id=location.hash.slice(1);const link=document.getElementById(id);if(link&&link.closest('#download-links')){document.getElementById('download-title').textContent=link.textContent;const destination=link.getAttribute('href');if(destination&&destination!=='#'){try{const url=new URL(destination,location.href);if(['https:','http:','file:'].includes(url.protocol)){document.getElementById('download-message').textContent='Abriendo tu recurso…';location.replace(url.href);}}catch(e){}}}
-</script></body></html>
+  </div>
+
+  <script>
+    const id = location.hash.slice(1);
+    const link = document.getElementById(id);
+    if (link && link.closest('#download-links')) {
+      document.getElementById('download-title').textContent = link.textContent;
+      const destination = link.getAttribute('href');
+      if (destination && destination !== '#') {
+        try {
+          const url = new URL(destination, location.href);
+          if (['https:', 'http:', 'file:'].includes(url.protocol)) {
+            document.getElementById('download-message').textContent = 'Abriendo tu recurso…';
+            location.replace(url.href);
+          }
+        } catch (e) {}
+      }
+    }
+  </script>
+</body>
+</html>
