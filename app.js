@@ -159,4 +159,24 @@ resourceSection.addEventListener('focusin', scheduleResource);
 resourceSection.addEventListener('focusout', () => setTimeout(scheduleResource, 0));
 resourceSection.addEventListener('click', scheduleResource);
 stage.addEventListener('touchend', scheduleResource, { passive: true });
-document.querySelector('#latest').
+
+document.querySelector('#latest').addEventListener('click', scheduleResource);
+
+document.addEventListener('visibilitychange', scheduleResource);
+
+if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => {
+        inView = entry.isIntersecting;
+        scheduleResource();
+    }, { threshold: .25 }).observe(stage);
+}
+
+new MutationObserver(scheduleResource).observe(document.body, {
+    subtree: true,
+    attributes: true,
+    attributeFilter: ['open']
+});
+
+syncAutoButton();
+scheduleResource();
+
