@@ -1,8 +1,77 @@
-/* Iglesia en Redes V20: mismas proporciones que las portadas existentes */
-.premium-card .thumb video{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s;pointer-events:none}
-.premium-card .thumb:hover video{transform:scale(1.05)}
-.new video{display:block;width:42%;height:96px;object-fit:cover;border-radius:13px;pointer-events:none}
-.preview video{display:block;width:100%;max-height:55vh;object-fit:contain;border-radius:12px;background:#124d4b}
-.preview .close{z-index:2}
-@media(max-width:850px){.new video{width:100%;height:auto;aspect-ratio:3/4}}
-@media(prefers-reduced-motion:reduce){.premium-card .thumb:hover video{transform:none}}
+
+/* Iglesia en Redes V20.1 - Multimedia Premium */
+
+/* Portadas Premium */
+.premium-card .thumb video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .35s;
+  pointer-events: none;
+}
+
+.premium-card .thumb:hover video {
+  transform: scale(1.05);
+}
+
+/* Lo más nuevo - Escritorio */
+#latest .new video {
+  display: block;
+  width: 42%;
+  max-width: 42%;
+  height: 96px;
+  min-width: 0;
+  flex-shrink: 0;
+  object-fit: cover;
+  border-radius: 13px;
+  pointer-events: none;
+}
+
+/* Lo más nuevo - Laptop */
+@media (max-width: 1050px) {
+  #latest .new video {
+    width: 38%;
+    max-width: 38%;
+    height: 82px;
+  }
+}
+
+/* Lo más nuevo - Tablet */
+@media (max-width: 850px) {
+  #latest .new video {
+    width: 100%;
+    max-width: 100%;
+    height: 110px;
+  }
+}
+
+/* Lo más nuevo - Teléfono */
+@media (max-width: 520px) {
+  #latest .new video {
+    width: 33%;
+    max-width: 33%;
+    height: 80px;
+  }
+}
+
+/* Vista ampliada */
+.preview video {
+  display: block;
+  width: 100%;
+  max-height: 55vh;
+  object-fit: contain;
+  border-radius: 12px;
+  background: #124d4b;
+}
+
+.preview .close {
+  z-index: 2;
+}
+
+/* Accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+  .premium-card .thumb:hover video {
+    transform: none;
+  }
+}
