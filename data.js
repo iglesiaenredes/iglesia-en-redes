@@ -29,6 +29,20 @@ const recursos = [
   }
 ];
 const premium = [
+   {
+    "id": "Plata-movimiento",
+    "title": "Plata Movimiento",
+    "price": 60.99,
+    "description": "Ocho visuales navideños para tu iglesia.",
+    "category": "NAVIDAD"
+  },
+   {
+    "id": "Temporizador-nacimiento",
+    "title": "Temporizador Nacimiento",
+    "price": 29.99,
+    "description": "Ocho visuales navideños para tu iglesia.",
+    "category": "NAVIDAD"
+  },
   {
     "id": "cascanueces",
     "title": "Cascanueces",
