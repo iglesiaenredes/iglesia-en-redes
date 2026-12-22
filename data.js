@@ -30,18 +30,22 @@ const recursos = [
 ];
 const premium = [
    {
-    "id": "Plata-movimiento",
-    "title": "Plata Movimiento",
-    "price": 60.99,
-    "description": "Ocho visuales navideños para tu iglesia.",
-    "category": "NAVIDAD"
+  "id": "Plata-movimiento",
+  "title": "Plata Movimiento",
+  "price": 60.99,
+  "description": "",
+  "category": "NAVIDAD",
+  "media": "Plata-movimiento.mp4",
+  "poster": "Plata-movimiento.webp"
   },
-   {
-    "id": "Temporizador-nacimiento",
-    "title": "Temporizador Nacimiento",
-    "price": 29.99,
-    "description": "Ocho visuales navideños para tu iglesia.",
-    "category": "NAVIDAD"
+  {
+  "id": "Temporizador-nacimiento",
+  "title": "Temporizador Nacimiento",
+  "price": 29.99,
+  "description": "",
+  "category": "NAVIDAD",
+  "media": "Temporizador-nacimiento.mp4",
+  "poster": "Temporizador-nacimiento.webp"
   },
   {
     "id": "cascanueces",
