@@ -33,13 +33,38 @@ function jump(i) {
   document.querySelector('#recursos').scrollIntoView({ behavior: 'smooth' });
 }
 
-recursos.slice(0, 3).forEach((r, i) => {
-  let b = document.createElement('button');
+
+const recientes = [
+  ...premium.slice(0, 2).map(r => ({ ...r, tipo: 'premium' })),
+  ...recursos.slice(0, 1).map(r => ({ ...r, tipo: 'gratis' }))
+];
+
+recientes.forEach(r => {
+  const b = document.createElement('button');
   b.className = 'new';
-  b.innerHTML = `<img src="assets/${r.id}.webp" alt=""><span><span class="newtag">RECIENTE</span><b>${r.title}</b><small>Recurso gratuito</small></span>`;
-  b.onclick = () => jump(i);
+
+  b.innerHTML = `
+    <img src="assets/${r.id}.webp" alt="${r.title}">
+    <span>
+      <span class="newtag">RECIENTE</span>
+      <b>${r.title}</b>
+      <small>${r.tipo === 'premium'
+        ? 'Recurso Premium'
+        : 'Recurso gratuito'}</small>
+    </span>`;
+
+  b.onclick = () => {
+    if (r.tipo === 'premium') {
+      document.querySelector('#premium')
+        .scrollIntoView({ behavior: 'smooth' });
+    } else {
+      jump(recursos.findIndex(item => item.id === r.id));
+    }
+  };
+
   document.querySelector('#latest').append(b);
 });
+
 
 function show(i) {
   const next = (i + n) % n;
