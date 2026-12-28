@@ -33,7 +33,7 @@ const premium = [
   "id": "Plata-movimiento",
   "title": "Plata Movimiento",
   "price": 60.99,
-  "description": "",
+  "description": "Te presentamos nuestro pack de 6 videos animados, de 10 segundos cada uno, inspirados en la elegancia de los tonos metálicos: plata, dorado y oro rosa.",
   "category": "NAVIDAD",
   "media": "Plata-movimiento.mp4",
   "poster": "Plata-movimiento.webp"
@@ -42,7 +42,7 @@ const premium = [
   "id": "Temporizador-nacimiento",
   "title": "Temporizador Nacimiento",
   "price": 29.99,
-  "description": "",
+  "description": "Te presentamos nuestro nuevo temporizador, inspirado en el nacimiento de Jesús, con una estética minimalista que combina tonos terracota y texturas de papel kraft.",
   "category": "NAVIDAD",
   "media": "Temporizador-nacimiento.mp4",
   "poster": "Temporizador-nacimiento.webp"
